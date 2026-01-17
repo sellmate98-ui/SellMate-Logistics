@@ -1,0 +1,5 @@
+{
+  "name": "SellMate Logistics Management",
+  "description": "A comprehensive logistics management system for tracking shipments, handling status updates, managing shipping rates, and auditing carrier discrepancies with automated delay tracking and duplicate detection.",
+  "requestFramePermissions": []
+}
